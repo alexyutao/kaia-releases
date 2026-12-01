@@ -4,13 +4,13 @@ Kaia 的公开下载与更新分发仓库。这里提供发布说明和安装文
 
 ## 当前版本
 
-[Kaia v0.37.2 · Windows 浏览记忆与衣橱修复](https://github.com/alexyutao/kaia-releases/releases/tag/v0.37.2)
+[Kaia v0.38.0 · Windows 后台同步与图片优化](https://github.com/alexyutao/kaia-releases/releases/tag/v0.38.0)
 
-**[下载 Windows x64 v0.37.2 完整安装包](https://github.com/alexyutao/kaia-releases/releases/download/v0.37.2/Kaia_0.37.2_x64-setup.exe)**
+**[下载 Windows x64 v0.38.0 完整安装包](https://github.com/alexyutao/kaia-releases/releases/download/v0.38.0/Kaia_0.38.0_x64-setup.exe)**
 
-[下载 macOS Apple Silicon v0.37.1 安装包](https://github.com/alexyutao/kaia-releases/releases/download/v0.37.1/Kaia_0.37.1_aarch64.dmg)
+[下载 macOS Apple Silicon v0.37.4 安装包](https://github.com/alexyutao/kaia-releases/releases/download/v0.37.4/Kaia_0.37.4_aarch64.dmg)
 
-Windows v0.37.2 修复了浏览器来源导入按钮和衣橱搜索框的焦点边框。可下载 EXE 手动安装或覆盖升级，校验值见 `SHA256SUMS-0.37.2.txt`。
+Windows v0.38.0 提供非阻塞后台同步、知识与 Skill 前置检索、按风格推荐穿搭，以及图片压缩、按需加载和旧图整理。可下载 EXE 或 MSI 手动覆盖升级，更新签名与校验值随发布提供，见 `SHA256SUMS-0.38.0.txt`。旧图片需在更新后的「设置 → 图片存储」中主动优化。
 
 ## 从旧版升级
 
@@ -22,7 +22,7 @@ Windows v0.37.2 修复了浏览器来源导入按钮和衣橱搜索框的焦点�
 
 ## 在线更新
 
-已使用公开更新源的旧版可在「设置 → 通用 → 应用更新」检查、下载并验证在线更新。Windows v0.37.2 通过上方的 EXE 手动安装，发布附件提供更新签名和 SHA-256 校验值。
+已使用公开更新源的旧版可在「设置 → 通用 → 应用更新」检查、下载并验证在线更新。Windows 与 macOS 共用的应用内更新入口继续使用同时提供两平台安装包的 v0.37.4；本次 v0.38.0 先发布 Windows 下载版，通过上方 EXE 或发布页中的 MSI 手动安装。
 
 仍使用私有更新源的旧版需先从上面的链接手动安装一次，之后即可使用公开更新源。
 
