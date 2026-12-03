@@ -18,14 +18,14 @@ Kaia 的公开下载与更新分发仓库。这里提供发布说明和安装文
 
 ## macOS 与 iOS
 
-当前对应安装包仍为 [v0.38.0](https://github.com/alexyutao/kaia-releases/releases/tag/v0.38.0)：[Apple Silicon DMG](https://github.com/alexyutao/kaia-releases/releases/download/v0.38.0/Kaia_0.38.0_aarch64.dmg) · [iOS ARM64 IPA](https://github.com/alexyutao/kaia-releases/releases/download/v0.38.0/Kaia_0.38.0_ios-arm64-unsigned.ipa)。iOS IPA 需要自行签名。
+macOS Apple Silicon 提供 DMG 和签名更新包。DMG 内的应用采用 ad-hoc 签名，未经过 Apple 公证。[下载 Apple Silicon DMG](https://github.com/alexyutao/kaia-releases/releases/download/v0.39.0/Kaia_0.39.0_aarch64.dmg)
 
-本次未提供这些平台的新同步构建；共同使用同一 WebDAV 目录的用户，请在各端兼容后再启用目录迁移。
+iOS ARM64 提供需自行签名的 IPA。安装使用覆盖目标设备的 Apple 开发描述文件，设备须开启开发者模式。[下载 iOS ARM64 IPA](https://github.com/alexyutao/kaia-releases/releases/download/v0.39.0/Kaia_0.39.0_ios-arm64-unsigned.ipa)
 
 ## 在线更新与验证
 
-Windows 可在“设置 → 通用 → 应用更新”检查、下载并验证签名更新。尚使用私有更新源的旧安装可先手动安装公开安装包，随后使用公开更新源。
+Windows x64 和 macOS Apple Silicon 可在“设置 → 通用 → 应用更新”检查、下载并验证签名更新。尚使用私有更新源的旧安装可先手动安装公开安装包，随后使用公开更新源。
 
-更新签名用于验证来源和完整性，与 Windows 发布者代码签名不同；当前安装包可能仍显示系统的发布者提示。
+更新签名用于验证更新包的来源和完整性。Windows 安装包可能显示系统的发布者提示。
 
 历史安装包和完整说明见 [Releases](https://github.com/alexyutao/kaia-releases/releases)。本仓库使用独立提交历史，不分发私有应用源码。
