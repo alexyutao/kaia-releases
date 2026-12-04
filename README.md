@@ -4,11 +4,11 @@ Kaia 的公开下载与更新分发仓库。这里提供发布说明和安装文
 
 ## Windows 当前版本
 
-[Kaia v0.39.0 · 对象同步与衣物资料依据](https://github.com/alexyutao/kaia-releases/releases/tag/v0.39.0)
+[Kaia v0.40.0 · 通用穿衣建议与对话排版](https://github.com/alexyutao/kaia-releases/releases/tag/v0.40.0)
 
-**[下载 Windows x64 EXE 安装包](https://github.com/alexyutao/kaia-releases/releases/download/v0.39.0/Kaia_0.39.0_x64-setup.exe)** · [MSI 安装包](https://github.com/alexyutao/kaia-releases/releases/download/v0.39.0/Kaia_0.39.0_x64_en-US.msi)
+**[下载 Windows x64 EXE 安装包](https://github.com/alexyutao/kaia-releases/releases/download/v0.40.0/Kaia_0.40.0_x64-setup.exe)**
 
-本版改进 WebDAV 对象同步、离线冲突隔离、旧历史大包迁移和图片缓存，并将成分、克重口径、厚薄及成衣尺寸纳入视觉档案资料依据。附件包含更新签名、Windows 更新清单及 `SHA256SUMS-0.39.0.txt`。
+首页直接显示基于天气的通用穿衣建议。对话结束后保留 Markdown 标题、段落和列表。发布附件包含更新签名、Windows 更新清单和 SHA-256 校验文件。
 
 ## 升级与同步迁移
 
