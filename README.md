@@ -1,37 +1,26 @@
-# Kaia 发布
+# Kaia v0.43.3
 
-Kaia 的公开下载与更新分发仓库。这里提供发布说明和安装文件，应用源码保存在独立的私有仓库。下载公开安装包无需 GitHub 登录。
+[查看发布说明](https://github.com/alexyutao/kaia-releases/releases/tag/v0.43.3) · [所有历史版本](https://github.com/alexyutao/kaia-releases/releases)
 
-## Windows 当前版本
+Kaia 的公开安装包可直接下载，无需登录 GitHub。当前版本支持 macOS Apple Silicon 和 iOS ARM64。
 
-[Kaia v0.43.2 · 轻量事项与训练积累](https://github.com/alexyutao/kaia-releases/releases/tag/v0.43.2)
+| 平台 | 安装包 | 文件校验 |
+| --- | --- | --- |
+| macOS Apple Silicon | [下载 DMG](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.3/Kaia_0.43.3_aarch64.dmg) | [SHA-256](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.3/SHA256SUMS-0.43.3-macos-arm64.txt) |
+| iOS ARM64 | [下载未签名 IPA](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.3/Kaia_0.43.3_ios-arm64-unsigned.ipa) | [SHA-256](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.3/SHA256SUMS-0.43.3-ios-arm64.txt) |
 
-**[下载 Windows x64 EXE 安装包](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.2/Kaia_0.43.2_x64-setup.exe)**
+## 本版变化
 
-事项只需标题即可记录，训练按年、月、日展示积累。历史训练从原始对话自动恢复日期和实绩，保留替换、跳过及补做内容，并合并同次训练的重复记录。发布附件包含 MSI、更新签名、Windows 更新清单和 SHA-256 校验文件。
+- 在「设置 → 数据与同步 → 本机存储」查看执行记录、图片和同步缓存的占用，按需无损压缩符合条件的历史正文。
+- 减少执行记录的重复写入。升级时保留已有对话和附件，不会自动清空历史数据。
+- 同步状态改为短暂浮动提示，点击可进入同步设置。
 
-共享训练恢复记录的设备需要使用 0.43.2 或更新版本。同步暂停仅在当前运行期间有效，重启后恢复同步。
+## 安装与升级
 
-## 升级与同步迁移
+**建议先备份本机数据。** 首次启动会将对话执行库升级到 v10。仅支持旧版执行库的客户端无法直接打开升级后的数据。
 
-先从系统托盘退出 Kaia，再覆盖安装。应用标识与用户数据目录保持不变。
+**macOS** 退出 Kaia，打开 DMG，将 Kaia 拖入「应用程序」覆盖安装。已有客户端也可通过应用内更新下载并验证签名更新包。应用采用 ad-hoc 签名，未经 Apple 公证。
 
-首次启用新同步格式时，在“设置 → WebDAV 同步”查看迁移预览，程序会先备份本机数据库。**共享目录迁移后，各设备须使用支持新对象同步格式的构建。** 旧应用可以继续本地使用，更新后再核对离线修改。
+**iOS** 安装前需使用自己的 Apple 开发证书和覆盖目标设备的描述文件重新签名，并在设备上启用开发者模式。覆盖安装时请沿用原有应用标识和签名团队。
 
-## macOS 与 iOS
-
-[Kaia v0.43.3 · 本机存储与浮动同步提示](https://github.com/alexyutao/kaia-releases/releases/tag/v0.43.3)
-
-可在「设置 → 数据与同步 → 本机存储」分析空间占用。升级前建议备份，0.43.2 无法直接打开升级后的本机对话执行库。
-
-macOS Apple Silicon 提供 DMG 和签名更新包。DMG 内的应用采用 ad-hoc 签名，未经过 Apple 公证。[下载 Apple Silicon DMG](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.3/Kaia_0.43.3_aarch64.dmg)
-
-iOS ARM64 提供需自行签名的 IPA。安装使用覆盖目标设备的 Apple 开发描述文件，设备须开启开发者模式。[下载 iOS ARM64 IPA](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.3/Kaia_0.43.3_ios-arm64-unsigned.ipa)
-
-## 在线更新与验证
-
-Windows x64 和 macOS Apple Silicon 可在“设置 → 通用 → 应用更新”检查、下载并验证签名更新。尚使用私有更新源的旧安装可先手动安装公开安装包，随后使用公开更新源。
-
-更新签名用于验证更新包的来源和完整性。Windows 安装包可能显示系统的发布者提示。
-
-历史安装包和完整说明见 [Releases](https://github.com/alexyutao/kaia-releases/releases)。本仓库使用独立提交历史，不分发私有应用源码。
+首次迁移共享 WebDAV 目录前，请先让各设备更新至兼容版本，并在同步设置中查看迁移预览。此仓库仅分发安装文件和发布说明，应用源码保存在独立的私有仓库。
