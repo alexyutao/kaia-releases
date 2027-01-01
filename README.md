@@ -20,9 +20,13 @@ Kaia 的公开下载与更新分发仓库。这里提供发布说明和安装文
 
 ## macOS 与 iOS
 
-macOS Apple Silicon 提供 DMG 和签名更新包。DMG 内的应用采用 ad-hoc 签名，未经过 Apple 公证。[下载 Apple Silicon DMG](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.2/Kaia_0.43.2_aarch64.dmg)
+[Kaia v0.43.3 · 本机存储与浮动同步提示](https://github.com/alexyutao/kaia-releases/releases/tag/v0.43.3)
 
-iOS ARM64 提供需自行签名的 IPA。安装使用覆盖目标设备的 Apple 开发描述文件，设备须开启开发者模式。[下载 iOS ARM64 IPA](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.2/Kaia_0.43.2_ios-arm64-unsigned.ipa)
+可在「设置 → 数据与同步 → 本机存储」分析空间占用。升级前建议备份，0.43.2 无法直接打开升级后的本机对话执行库。
+
+macOS Apple Silicon 提供 DMG 和签名更新包。DMG 内的应用采用 ad-hoc 签名，未经过 Apple 公证。[下载 Apple Silicon DMG](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.3/Kaia_0.43.3_aarch64.dmg)
+
+iOS ARM64 提供需自行签名的 IPA。安装使用覆盖目标设备的 Apple 开发描述文件，设备须开启开发者模式。[下载 iOS ARM64 IPA](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.3/Kaia_0.43.3_ios-arm64-unsigned.ipa)
 
 ## 在线更新与验证
 
