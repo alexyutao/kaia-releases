@@ -2,11 +2,11 @@
 
 [查看发布说明](https://github.com/alexyutao/kaia-releases/releases/tag/v0.43.4) · [所有历史版本](https://github.com/alexyutao/kaia-releases/releases)
 
-Kaia 的公开安装包可直接下载，无需登录 GitHub。本次更新适用于 macOS Apple Silicon 和 iOS ARM64。Windows x64 仍提供 v0.43.3。
+Kaia 的公开安装包可直接下载，无需登录 GitHub。本次更新适用于 Windows x64、macOS Apple Silicon 和 iOS ARM64。
 
 | 平台 | 安装包 | 文件校验 |
 | --- | --- | --- |
-| Windows x64 · v0.43.3 | [下载 EXE（推荐）](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.3/Kaia_0.43.3_x64-setup.exe) · [下载 MSI](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.3/Kaia_0.43.3_x64_en-US.msi) | [SHA-256](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.3/SHA256SUMS-0.43.3.txt) |
+| Windows x64 | [下载 EXE（推荐）](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/Kaia_0.43.4_x64-setup.exe) · [下载 MSI](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/Kaia_0.43.4_x64_en-US.msi) | [SHA-256](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/SHA256SUMS-0.43.4.txt) |
 | macOS Apple Silicon | [下载 DMG](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/Kaia_0.43.4_aarch64.dmg) | [SHA-256](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/SHA256SUMS-0.43.4-macos-arm64.txt) |
 | iOS ARM64 | [下载未签名 IPA](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/Kaia_0.43.4_ios-arm64-unsigned.ipa) | [SHA-256](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/SHA256SUMS-0.43.4-ios-arm64.txt) |
 
