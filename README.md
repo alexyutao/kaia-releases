@@ -1,24 +1,24 @@
-# Kaia v0.43.4
+# Kaia v0.43.5
 
-[查看发布说明](https://github.com/alexyutao/kaia-releases/releases/tag/v0.43.4) · [所有历史版本](https://github.com/alexyutao/kaia-releases/releases)
+[查看发布说明](https://github.com/alexyutao/kaia-releases/releases/tag/v0.43.5) · [所有历史版本](https://github.com/alexyutao/kaia-releases/releases)
 
 Kaia 的公开安装包可直接下载，无需登录 GitHub。本次更新适用于 Windows x64、macOS Apple Silicon 和 iOS ARM64。
 
 | 平台 | 安装包 | 文件校验 |
 | --- | --- | --- |
-| Windows x64 | [下载 EXE（推荐）](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/Kaia_0.43.4_x64-setup.exe) · [下载 MSI](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/Kaia_0.43.4_x64_en-US.msi) | [SHA-256](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/SHA256SUMS-0.43.4.txt) |
-| macOS Apple Silicon | [下载 DMG](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/Kaia_0.43.4_aarch64.dmg) | [SHA-256](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/SHA256SUMS-0.43.4-macos-arm64.txt) |
-| iOS ARM64 | [下载未签名 IPA](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/Kaia_0.43.4_ios-arm64-unsigned.ipa) | [SHA-256](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.4/SHA256SUMS-0.43.4-ios-arm64.txt) |
+| Windows x64 | [下载 EXE（推荐）](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.5/Kaia_0.43.5_x64-setup.exe) · [下载 MSI](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.5/Kaia_0.43.5_x64_en-US.msi) | [SHA-256](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.5/SHA256SUMS-0.43.5.txt) |
+| macOS Apple Silicon | [下载 DMG](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.5/Kaia_0.43.5_aarch64.dmg) | [SHA-256](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.5/SHA256SUMS-0.43.5-macos-arm64.txt) |
+| iOS ARM64 | [下载未签名 IPA](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.5/Kaia_0.43.5_ios-arm64-unsigned.ipa) | [SHA-256](https://github.com/alexyutao/kaia-releases/releases/download/v0.43.5/SHA256SUMS-0.43.5-ios-arm64.txt) |
 
 ## 本版变化
 
-- 「设置 → 数据与同步 → 本机存储」直接显示当前占用和设备可用空间，保留刷新与两项自动维护偏好。
-- 「高级设置 → 后台运行 → 本机空间维护」新增数据库空间回收、精简历史和清理重复同步临时文件，三项均默认关闭。回收数据库空间时需要临时空间。精简历史会删除过期工具全文和冗余执行快照，无法在应用内撤销。
-- 填写 WebDAV 地址时会提示主机名中的空格和无效端口，保留路径中的合法空格。
+- 对话和训练页共用同一份训练记录。可以在对话中补记临时动作、替换动作或核对过去的训练。
+- 首次保存实绩时需填写实际训练日期。训练结束前会提醒你核对尚未记录的动作，也可以明确标记为部分完成。
+- 同一计划可以共用长期规则和计划说明，下一轮目标会随训练记录保留。
 
 ## 安装与升级
 
-**建议先备份本机数据。** 从 v0.43.3 之前的版本升级时，首次启动会将对话执行库升级到 v10。仅支持旧格式的客户端无法直接打开升级后的数据。
+**建议先备份本机数据。** 如果在多台设备间同步训练记录，请将这些设备都升级到 v0.43.5 或更新版本。旧版本无法读取含有计划说明的训练记录。
 
 **Windows** 从系统托盘退出 Kaia，再运行 EXE 覆盖安装。使用 MSI 安装的用户可继续使用 MSI。也可从「设置 → 通用 → 应用更新」升级，客户端会自动验证更新签名。
 
